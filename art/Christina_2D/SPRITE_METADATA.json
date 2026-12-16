@@ -1,0 +1,72 @@
+{
+  "idle": {
+    "count": 16,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "blink": {
+    "count": 3,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "happy": {
+    "count": 6,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "touch": {
+    "count": 5,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "sleep": {
+    "count": 12,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "wake": {
+    "count": 5,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "music": {
+    "count": 8,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "charge": {
+    "count": 8,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "drag": {
+    "count": 1,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  },
+  "low": {
+    "count": 6,
+    "width": 320,
+    "height": 320,
+    "baseline_px": 304,
+    "center_px": 160
+  }
+}

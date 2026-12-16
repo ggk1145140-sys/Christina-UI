@@ -1,0 +1,46 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.guoug.christina">
+    <!-- Insert as children of <manifest>. If a <queries> element exists, merge its <intent> into it. -->
+<uses-permission android:name="android.permission.SET_WALLPAPER"/>
+<queries><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+<uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <application android:label="Christina UI" android:icon="@drawable/christina_icon" android:theme="@style/AppTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <service android:name=".home.ChristinaWallpaper" android:label="@string/home_wallpaper_name" android:exported="true" android:permission="android.permission.BIND_WALLPAPER">
+ <intent-filter><action android:name="android.service.wallpaper.WallpaperService"/></intent-filter>
+ <meta-data android:name="android.service.wallpaper" android:resource="@xml/home_wallpaper"/>
+</service>
+<receiver android:name=".home.ChristinaWidget" android:exported="false" android:label="@string/home_widget_name">
+ <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+ <meta-data android:name="android.appwidget.provider" android:resource="@xml/home_widget"/>
+</receiver>
+<activity android:name=".home.WidgetSetup" android:exported="true" android:label="@string/home_widget_name">
+ <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter>
+</activity>
+<activity android:name=".home.ChristinaHome" android:exported="true" android:label="Christina Launcher" android:launchMode="singleTask">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+</activity>
+<activity android:name=".home.WallpaperPanel" android:exported="false"/>
+<activity android:name=".home.IconPanel" android:exported="false"/>
+<activity android:name=".home.ShortcutTarget" android:exported="false" android:noHistory="true" android:excludeFromRecents="true"/>
+<activity android:name=".overlay.OverlayPanel" android:exported="false"/>
+<service android:name=".overlay.IslandService" android:exported="false" android:foregroundServiceType="specialUse">
+  <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started interactive display of locally observed media, battery and chosen notifications near the camera cutout"/>
+</service>
+<service android:name=".overlay.PetService" android:exported="false" android:foregroundServiceType="specialUse">
+  <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="User-started interactive desktop pet; stays animated only when visible"/>
+</service>
+<service android:name=".overlay.IslandNotificationListener" android:label="Christina UI · 灵动岛" android:exported="true" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+  <intent-filter><action android:name="android.service.notification.NotificationListenerService"/></intent-filter>
+</service>
+    <service android:name=".home.Christina3DWallpaper" android:enabled="false" android:label="Christina 实时 3D 壁纸" android:exported="true" android:permission="android.permission.BIND_WALLPAPER">
+ <intent-filter><action android:name="android.service.wallpaper.WallpaperService"/></intent-filter>
+ <meta-data android:name="android.service.wallpaper" android:resource="@xml/home_wallpaper"/>
+</service>
+    </application>
+</manifest>

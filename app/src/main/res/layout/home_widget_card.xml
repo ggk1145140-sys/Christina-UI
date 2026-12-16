@@ -1,0 +1,46 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/home_widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/home_widget_background">
+<ImageView android:id="@+id/home_widget_tint" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:padding="11dp">
+<TextView android:id="@+id/home_widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end" android:textSize="11sp" android:textColor="#EEE7FA" android:text="CHRISTINA"/>
+<TextClock android:id="@+id/home_widget_clock" android:layout_width="match_parent" android:layout_height="wrap_content" android:format12Hour="h:mm" android:format24Hour="HH:mm" android:textSize="34sp" android:textColor="#FFF8FF"/>
+<AnalogClock android:id="@+id/home_widget_analog" android:layout_width="60dp" android:layout_height="60dp" android:layout_gravity="center_horizontal" android:visibility="gone"/>
+<Chronometer android:id="@+id/home_widget_timer" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="26sp" android:textColor="#FFF8FF" android:visibility="gone"/>
+<ImageView android:id="@+id/home_widget_image" android:layout_width="match_parent" android:layout_height="62dp" android:scaleType="fitCenter" android:visibility="gone"/>
+<TextView android:id="@+id/home_widget_body" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="3" android:ellipsize="end" android:textSize="17sp" android:textColor="#FFF8FF" android:visibility="gone"/>
+<LinearLayout android:id="@+id/home_widget_controls" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:visibility="gone">
+<TextView android:id="@+id/home_widget_prev" android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1" android:text="上一首" android:gravity="center" android:textColor="#FFF8FF" android:textSize="11sp"/>
+<TextView android:id="@+id/home_widget_play" android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1" android:text="播放 / 暂停" android:gravity="center" android:textColor="#FFF8FF" android:textSize="11sp"/>
+<TextView android:id="@+id/home_widget_next" android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1" android:text="下一首" android:gravity="center" android:textColor="#FFF8FF" android:textSize="11sp"/>
+</LinearLayout>
+<LinearLayout android:id="@+id/home_grid" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:visibility="gone">
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+<FrameLayout android:id="@+id/home_grid_cell0" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="1dp">
+<TextView android:id="@+id/home_grid_text0" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="11sp" android:maxLines="2" android:ellipsize="end"/>
+<TextClock android:id="@+id/home_grid_clock0" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="17sp" android:format12Hour="h:mm" android:format24Hour="HH:mm" android:visibility="gone"/>
+<ImageView android:id="@+id/home_grid_image0" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:visibility="gone"/>
+<Chronometer android:id="@+id/home_grid_timer0" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="12sp" android:textColor="#FFF6FF" android:visibility="gone"/>
+</FrameLayout>
+<FrameLayout android:id="@+id/home_grid_cell1" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="1dp">
+<TextView android:id="@+id/home_grid_text1" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="11sp" android:maxLines="2" android:ellipsize="end"/>
+<TextClock android:id="@+id/home_grid_clock1" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="17sp" android:format12Hour="h:mm" android:format24Hour="HH:mm" android:visibility="gone"/>
+<ImageView android:id="@+id/home_grid_image1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:visibility="gone"/>
+<Chronometer android:id="@+id/home_grid_timer1" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="12sp" android:textColor="#FFF6FF" android:visibility="gone"/>
+</FrameLayout>
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+<FrameLayout android:id="@+id/home_grid_cell2" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="1dp">
+<TextView android:id="@+id/home_grid_text2" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="11sp" android:maxLines="2" android:ellipsize="end"/>
+<TextClock android:id="@+id/home_grid_clock2" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="17sp" android:format12Hour="h:mm" android:format24Hour="HH:mm" android:visibility="gone"/>
+<ImageView android:id="@+id/home_grid_image2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:visibility="gone"/>
+<Chronometer android:id="@+id/home_grid_timer2" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="12sp" android:textColor="#FFF6FF" android:visibility="gone"/>
+</FrameLayout>
+<FrameLayout android:id="@+id/home_grid_cell3" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="1dp">
+<TextView android:id="@+id/home_grid_text3" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="11sp" android:maxLines="2" android:ellipsize="end"/>
+<TextClock android:id="@+id/home_grid_clock3" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="#FFF6FF" android:textSize="17sp" android:format12Hour="h:mm" android:format24Hour="HH:mm" android:visibility="gone"/>
+<ImageView android:id="@+id/home_grid_image3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:visibility="gone"/>
+<Chronometer android:id="@+id/home_grid_timer3" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textSize="12sp" android:textColor="#FFF6FF" android:visibility="gone"/>
+</FrameLayout>
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+</FrameLayout>
